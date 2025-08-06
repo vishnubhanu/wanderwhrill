@@ -1,97 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
 
     <!-- Tailwind CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="./media/logo.png" type="image/x-icon">
-
+    <link rel="shortcut icon" href="./media/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="./style.css" />
     <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
-        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Text:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Text:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-</head>
-
-<body>
-
+  <body class="overflow-x-hidden">
     <div class="hero">
-        <!-- Navigation Bar -->
+      <!-- Navigation Bar -->
 
-        <nav class=" bg-transparent h-100px flex items-center justify-between px-20 absolute top-0 w-full z-2">
+      <nav
+        class=" gap-5 bg-black/50 p-5 h-100vh flex items-center justify-between px-20 absolute top-0 w-full z-2"
+      >
+        <!-- logo -->
 
+        <a href="">
+          <img
+            class="bg-white rounded-full"
+            width="80px"
+            src="./media/logo.png"
+            alt=""
+          />
+        </a>
 
-            <!-- logo -->
-
-
-
-            <a href="">
-                <img class="" width="80px" src="./media/logo.png" alt="">
+        <!-- nav items -->
+        <ul
+          class="lg:text-xl sm:text-[9px] justify-center list-none flex gap-5 mr-10 mt-10 text-2xl font-medium text-white"
+        >
+          <li>
+            <a class="hover:underline underline-offset-10" href="">
+              Things to do
             </a>
-
-            <!-- nav items -->
-            <ul class="list-none flex gap-5 mr-10 text-2xl font-medium text-white">
-                <li><a class="hover:underline underline-offset-38" href="">
-                        Things to do
-                    </a></li>
-                <li><a class="hover:underline underline-offset-38" href="">
-                        Where to go
-                    </a></li>
-                <li><a class="hover:underline underline-offset-38" href="">
-                        What to see
-                    </a></li>
-                <li><a class="hover:underline underline-offset-38" href="">
-                        Plan your trip
-                    </a></li>
-                <li><a class="hover:underline underline-offset-38" href="">
-                        Events
-                    </a></li>
-            </ul>
-            <div class="text-2xl text-white border p-1.5 rounded-full hover:bg-black/20">
-                <i class="fa-regular fa-map"></i>
-            </div>
-            <div class="text-2xl text-white border p-1.5 rounded-full hover:bg-black/20">
-                <i class="fa-solid fa-magnifying-glass"></i>
-            </div>
-        </nav>
-
-        <!-- background video -->
-        <video class=" w-full h-auto relative" loop autoplay muted playsinline
-            src="./media/3018669-hd_1920_1080_24fps.mp4"></video>
-
-        <div class="bg-black w-full h-214 absolute top-0 z-1 opacity-25"></div>
-
-        <div class="absolute top-60 ml-25 text-white z-2 font-mono font-black w-200">
-            <h1 class="text-7xl mb-5">Find your place in WanderWhrill</h1>
-            <p class="text-1xl font-light">Where endless sunshine meets vibrant culture, enriching experiences and limitless adventure.</p>
+          </li>
+          <li>
+            <a class="hover:underline underline-offset-10" href="">
+              Where to go
+            </a>
+          </li>
+          <li>
+            <a class="hover:underline underline-offset-10" href="">
+              What to see
+            </a>
+          </li>
+          <li>
+            <a class="hover:underline underline-offset-10" href="./plan.html">
+              Plan your trip
+            </a>
+          </li>
+          <li>
+            <a class="hover:underline underline-offset-10" href=""> Events </a>
+          </li>
+        </ul>
+        <div class="gap-5 flex">
+        <div
+          class="text-2xl text-white border p-1.5 rounded-full hover:bg-black/20"
+        >
+          <i class="fa-regular fa-map"></i>
         </div>
+        <div
+          class="text-2xl text-white border p-1.5 rounded-full hover:bg-black/20"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        </div>
+      </nav>
+
+      <!-- background video -->
+      <div class="relative w-full aspect-video overflow-hidden">
+        <video
+          class="absolute top-0 left-0 w-full h-full object-cover"
+          loop
+          autoplay
+          muted
+          playsinline
+          src="./media/3018669-hd_1920_1080_24fps.mp4"
+        ></video>
+      </div>
+
+      <div class="bg-black w-full h-214 absolute top-0 z-1 opacity-25"></div>
+
+      <div
+        class="absolute top-60 ml-25 text-white z-2 font-mono font-black w-200"
+      >
+        <h1 class="text-7xl mb-5">Find your place in WanderWhrill</h1>
+        <p class="text-1xl font-light">
+          Where endless sunshine meets vibrant culture, enriching experiences
+          and limitless adventure.
+        </p>
+      </div>
     </div>
-
-
 
     <!-- Next Section -->
 
-    <div class="">
-        
-    </div>
-
-
-
-
-
-</body>
-
+    <div class=""></div>
+  </body>
 </html>
